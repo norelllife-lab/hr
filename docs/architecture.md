@@ -5,7 +5,7 @@ Norell HR should start as one modular application, not several separate services
 Recommended shape:
 
 ```text
-norell-hr/
+hr/
   app/
     core/
       config
@@ -44,8 +44,8 @@ This avoids building internal sync between HR and timeclock before the people mo
 Potential later split:
 
 ```text
-norell-hr = source of truth
-norell-timeclock = separate app consuming Norell HR API
+hr = source of truth
+timeclock = separate app consuming Norell HR API
 ```
 
 For the first implementation, timeclock should be a module inside HR or share the same people/employment database.
@@ -65,4 +65,3 @@ Important entities:
 Employment-specific fields such as employment type, start date, role, workplace, salary type, and salary amount should belong to employments, not directly to people.
 
 External IDs should be modeled separately so the same person can be linked to Fortnox, Microsoft, Teams, and future systems.
-

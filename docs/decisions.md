@@ -4,11 +4,13 @@
 
 `Norell Core` is the umbrella name for internal systems and integrations.
 
-Individual repositories/apps should use the `norell-x` naming convention when useful:
+Inside the `Norells` GitHub organization, repository names should be short domain names:
 
-- norell-hr
-- norell-timeclock
-- norell-wce
+- hr
+- timeclock
+- wce
+
+Use `norell-x` prefixes only when a repository lives outside the `Norells` organization or needs to be portable as a standalone product.
 
 ## 2026-07-02: HR As Source Of Truth
 
@@ -42,4 +44,3 @@ Examples:
 The system should log important changes.
 
 For legally sensitive modules such as personalliggare, events should be append-only. Corrections should be recorded as new events rather than silently overwriting historical rows.
-
